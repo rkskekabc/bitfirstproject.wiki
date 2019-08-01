@@ -1,13 +1,65 @@
-# 비트 최종 프로젝트
-
-[소스 코드 바로가기](https://github.com/rkskekabc/shoppingmall)
-
-[- 사용자 시나리오](https://github.com/rkskekabc/bitfirstproject/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
-
-[- ER 다이어그램](https://github.com/rkskekabc/bitfirstproject/wiki/%EC%87%BC%ED%95%91%EB%AA%B0-ER%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-
-[- Use Case 다이어그램](https://github.com/rkskekabc/bitfirstproject/wiki/%EC%87%BC%ED%95%91%EB%AA%B0-Use-Case-Diagram)
-
-[- 플로우 다이어그램](https://github.com/rkskekabc/bitfirstproject/wiki/%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8(%EB%A1%9C%EA%B7%B8%EC%9D%B8))
-
-[- 시퀀스 다이어그램](https://github.com/rkskekabc/bitfirstproject/wiki/%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+아이디 존재 여부 | /api/member/checkid |  |  |  |  |  
+이메일 존재 여부 | /api/member/checkemail |  |  |  |  |  
+회원가입 처리 | /api/member |  |  |  |  |  
+회원정보 수정 | /api/member/{no} |  |  |  |  |  
+로그인 처리 요청 | /api/member/login |  |  |  |  |  
+로그아웃 요청 | /api/member/logout |  |  |  |  |  
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+상위옵션 가져오기 | /api/option/parent |  |  |  |  |  
+상위옵션 입력 | /api/option/parent |  |  |  |  |  
+상위옵션 변경 | /api/option/parent/{no} |  |  |  |  |  
+상위옵션 삭제 | /api/option/parent/{no} |  |  |  |  |  
+하위옵션 가져오기 | /api/option/child |  |  |  |  |  
+상위옵션에 달린 하위옵션 가져오기 | /api/option/child/parent/{optionParentNo} |  |  |  |  |  
+하위옵션 입력 | /api/option/child |  |  |  |  |  
+하위옵션 변경 | /api/option/child/{no} |  |  |  |  |  
+하위옵션 삭제 | /api/option/child/{no} |  |  |  |  |  
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+카테고리목록 | /api/category |  |  |  |  |  
+특정 카테고리 선택 | /api/category/{no} |  |  |  |  |  
+카테고리등록 | /api/category |  |  |  |  |  
+카테고리수정 | /api/category/{no} |  |  |  |  |  
+카테고리삭제 | /api/category/{no} |  |  |  |  |  
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+상품목록 | /api/product |  |  |  |  |  
+상품상세보기 | /api/product/{no} |  |  |  |  |  
+상품등록 | /api/product |  |  |  |  |  
+상품수정 | /api/product/{no} |  |  |  |  |   
+상품삭제 | /api/product/{no} |  |  |  |  |   
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+상세옵션목록 | /api/optiondetail |  |  |  |  |  
+상세옵션선택 | /api/optiondetail/{no} |  |  |  |  |  
+상세옵션입력 | /api/optiondetail |  |  |  |  |  
+상세옵션수정 | /api/optiondetail/{no} |  |  |  |  |  
+상세옵션삭제 | /api/optiondetail/{no} |  |  |  |  |  
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+장바구니목록 | /api/cart/{memberNo} |  |  |  |  |  
+장바구니등록 | /api/cart |  |  |  |  |  
+장바구니수정 | /api/cart |  |  |  |  |  
+장바구니에서 제거 | /api/cart |  |  |  |  |  
+장바구니 비우기 | /api/cart/{memberNo} |  |  |  |  |  
+  
+  
+API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
+ ---- | ---- | ---- | ---- | ---- | ---- | ---- 
+주문내역 목록 | /api/order |  |  |  |  |  
+주문내역 | /api/order/{no} |  |  |  |  |  
+주문(장바구니) | /api/order/cart/{memberNo} |  |  |  |  |  
+주문(상품) | /api/order/productorder |  |  |  |  |  
