@@ -37,37 +37,37 @@ API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발
 
 API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
  ---- | ---- | ---- | ---- | ---- | ---- | ---- 
-상품목록 | /api/product |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D.md)
-상품상세보기 | /api/product/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0.md)
-상품등록 | /api/product |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D.md)
-상품수정 | /api/product/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%88%98%EC%A0%95.md)
-상품삭제 | /api/product/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%82%AD%EC%A0%9C.md)
+상품목록 | /api/product | 7/17 | 30m | 7/17, 7/20 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D.md)
+상품상세보기 | /api/product/{no} | 7/17 | 30m | 7/17, 7/20 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0.md)
+상품등록 | /api/product | 7/17 | 30m | 7/17, 7/20 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D.md)
+상품수정 | /api/product/{no} | 7/17 | 30m | 7/17, 7/20 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%88%98%EC%A0%95.md)
+상품삭제 | /api/product/{no} | 7/17 | 30m | 7/17, 7/20 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Product/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%ED%92%88%EC%82%AD%EC%A0%9C.md)
   
 ## OptionDetail  
 
 API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
  ---- | ---- | ---- | ---- | ---- | ---- | ---- 
-상세옵션목록 | /api/optiondetail |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EB%AA%A9%EB%A1%9D.md)
-상세옵션선택 | /api/optiondetail/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%84%A0%ED%83%9D.md)
-상세옵션입력 | /api/optiondetail |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%9E%85%EB%A0%A5.md)
-상세옵션수정 | /api/optiondetail/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%88%98%EC%A0%95.md)
-상세옵션삭제 | /api/optiondetail/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%82%AD%EC%A0%9C.md)
+상세옵션목록 | /api/optiondetail | 7/29 | 30m | 7/29, 7/30 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EB%AA%A9%EB%A1%9D.md)
+상세옵션선택 | /api/optiondetail/{no} | 7/29 | 30m | 7/29, 7/30 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%84%A0%ED%83%9D.md)
+상세옵션입력 | /api/optiondetail | 7/29 | 30m | 7/29, 7/30 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%9E%85%EB%A0%A5.md)
+상세옵션수정 | /api/optiondetail/{no} | 7/29 | 30m | 7/29, 7/30 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%88%98%EC%A0%95.md)
+상세옵션삭제 | /api/optiondetail/{no} | 7/29 | 30m | 7/29, 7/30 | 30m |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/OptionDetail/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%83%81%EC%84%B8%EC%98%B5%EC%85%98%EC%82%AD%EC%A0%9C.md)
   
 ## Cart  
 
 API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
  ---- | ---- | ---- | ---- | ---- | ---- | ---- 
-장바구니목록 | /api/cart/{memberNo} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%AA%A9%EB%A1%9D.md)
-장바구니등록 | /api/cart |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%93%B1%EB%A1%9D.md)
-장바구니수정 | /api/cart |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EC%88%98%EC%A0%95.md)
-장바구니에서 제거 | /api/cart |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EC%97%90%EC%84%9C%20%EC%A0%9C%EA%B1%B0.md)
-장바구니 비우기 | /api/cart/{memberNo} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%B9%84%EC%9A%B0%EA%B8%B0.md)
+장바구니목록 | /api/cart/{memberNo} | 7/20 ~ 7/23 | 1h | 7/20, 7/23, 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%AA%A9%EB%A1%9D.md)
+장바구니등록 | /api/cart | 7/20 ~ 7/23 | 1h | 7/20, 7/23, 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%93%B1%EB%A1%9D.md)
+장바구니수정 | /api/cart | 7/20 ~ 7/23 | 1h | 7/20, 7/23, 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EC%88%98%EC%A0%95.md)
+장바구니에서 제거 | /api/cart | 7/20 ~ 7/23 | 1h | 7/20, 7/23, 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EC%97%90%EC%84%9C%20%EC%A0%9C%EA%B1%B0.md)
+장바구니 비우기 | /api/cart/{memberNo} | 7/20 ~ 7/23 | 1h | 7/20, 7/23, 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Cart/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EB%B9%84%EC%9A%B0%EA%B8%B0.md)
   
 ## Order  
   
 API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
  ---- | ---- | ---- | ---- | ---- | ---- | ---- 
-주문내역 목록 | /api/order |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD%EB%AA%A9%EB%A1%9D.md)
-주문내역 | /api/order/{no} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD.md)
-주문(장바구니) | /api/order/cart/{memberNo} |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8(%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88).md)
-주문(상품) | /api/order/productorder |  |  |  |  |  [링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8(%EC%83%81%ED%92%88).md)
+주문내역 목록 | /api/order | 7/23 ~ 7/25 | 1h | 7/23 ~ 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD%EB%AA%A9%EB%A1%9D.md)
+주문내역 | /api/order/{no} | 7/23 ~ 7/25 | 1h | 7/23 ~ 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD.md)
+주문(장바구니) | /api/order/cart/{memberNo} | 7/23 ~ 7/25 | 1h | 7/23 ~ 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8(%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88).md)
+주문(상품) | /api/order/productorder | 7/23 ~ 7/25 | 1h | 7/23 ~ 7/31 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Order/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%A3%BC%EB%AC%B8(%EC%83%81%ED%92%88).md)
