@@ -2,12 +2,12 @@
 
 API 목록		| url		| 예상일정		| 예상소요시간	| 개발일정		| 개발시간		| 작업결과서
  ---- | ---- | ---- | ---- | ---- | ---- | ---- 
-아이디 존재 여부 | /api/member/checkid |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%95%84%EC%9D%B4%EB%94%94%20%EC%A1%B4%EC%9E%AC%EC%97%AC%EB%B6%80.md)
-이메일 존재 여부 | /api/member/checkemail |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9D%B4%EB%A9%94%EC%9D%BC%20%EC%A1%B4%EC%9E%AC%EC%97%AC%EB%B6%80.md)
-회원가입 처리 | /api/member |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EC%B2%98%EB%A6%AC.md)
-회원정보 수정 | /api/member/{no} |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95.md)
-로그인 처리 요청 | /api/member/login |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9A%94%EC%B2%AD.md)
-로그아웃 요청 | /api/member/logout |  |  |  |  |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83%EC%9A%94%EC%B2%AD.md)
+아이디 존재 여부 | /api/member/checkid | 7/15 | 1h | 7/15, 7/16 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%95%84%EC%9D%B4%EB%94%94%20%EC%A1%B4%EC%9E%AC%EC%97%AC%EB%B6%80.md)
+이메일 존재 여부 | /api/member/checkemail | 7/15 | 1h | 7/15, 7/16 | 2h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EC%9D%B4%EB%A9%94%EC%9D%BC%20%EC%A1%B4%EC%9E%AC%EC%97%AC%EB%B6%80.md)
+회원가입 처리 | /api/member | 7/15 | 1h | 7/15 | 1h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EC%B2%98%EB%A6%AC.md)
+회원정보 수정 | /api/member/{no} | 7/15 | 1h | 7/15 | 1h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%EC%88%98%EC%A0%95.md)
+로그인 처리 요청 | /api/member/login | 7/15 | 1h | 7/15 | 1h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9A%94%EC%B2%AD.md)
+로그아웃 요청 | /api/member/logout | 7/15 | 1h | 7/15 | 1h |[링크](https://github.com/rkskekabc/bitfirstproject/blob/master/api%EB%AC%B8%EC%84%9C/Member/%EC%9E%91%EC%97%85%EA%B2%B0%EA%B3%BC-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83%EC%9A%94%EC%B2%AD.md)
   
 ## Option  
   
